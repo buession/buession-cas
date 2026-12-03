@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+		 xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<name>Buession CAS Parent</name>
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
 		<groupId>com.buession</groupId>
 		<artifactId>parent</artifactId>
 		<relativePath/>
-		<version>5.0.0</version>
+		<version>5.0.1</version>
 	</parent>
 	<groupId>com.buession.cas</groupId>
 	<artifactId>buession-cas-parent</artifactId>
 	<url>https://cas.buession.com/</url>
 	<description>Buession Framework CAS Parent</description>
-	<version>5.0.0</version>
+	<version>5.0.1</version>
 	<packaging>pom</packaging>
 
 	<organization>
@@ -63,13 +63,13 @@
 		<project.java.version>21</project.java.version>
 		<maven.compiler.source>21</maven.compiler.source>
 		<maven.compiler.target>21</maven.compiler.target>
-		<buession.version>5.0.0</buession.version>
-		<buession.security.version>5.0.0</buession.security.version>
-		<buession.logging.version>3.0.0</buession.logging.version>
-		<buession.springboot.version>5.0.0</buession.springboot.version>
-		<buession.springcloud.version>5.0.0</buession.springcloud.version>
+		<buession.version>5.0.1</buession.version>
+		<buession.security.version>5.0.1</buession.security.version>
+		<buession.logging.version>3.0.1</buession.logging.version>
+		<buession.springboot.version>5.0.1</buession.springboot.version>
+		<buession.springcloud.version>5.0.1</buession.springcloud.version>
 		<springframework.cloud.version>4.3.3</springframework.cloud.version>
-		<cas.version>7.3.7.3</cas.version>
+		<cas.version>7.3.8.3</cas.version>
 	</properties>
 
 	<dependencyManagement>
