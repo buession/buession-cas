@@ -2,7 +2,18 @@
 ===========================
 
 
-## [5.0.1](https://github.com/buession/buession-cas/releases/tag/v5.0.0) (2026-12-03)
+## [5.0.2](https://github.com/buession/buession-cas/releases/tag/v5.0.2) (2026-12-29)
+
+### 🔨依赖升级
+
+- [依赖库版本升级和安全漏洞修复](https://github.com/buession/buession-parent/releases/tag/v5.0.2)
+- [cas](https://www.apereo.org/projects/cas) 版本升级至 7.3.8.3
+
+
+---
+
+
+## [5.0.1](https://github.com/buession/buession-cas/releases/tag/v5.0.1) (2026-12-03)
 
 ### 🔨依赖升级
 
